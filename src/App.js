@@ -1,23 +1,20 @@
-import logo from './logo.svg';
 import './App.css';
+import FirstCom from './MyProjects/FirstComponent';
+import InputForm  from './MyProjects/inputForm';
+import MyForms from './MyProjects/MyForm';
+import Scoreboard from "./MyProjects/Challange"
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="App" style={{marginTop:"300px"}}>
+      {/* <FirstCom/><hr/>
+      <InputForm/> <br/><br/><br/>
+      <MyForms/> <hr/> */}
+      <Scoreboard/>
+
+
+      
+     
     </div>
   );
 }
